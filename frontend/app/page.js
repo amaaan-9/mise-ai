@@ -66,7 +66,7 @@ export default function Home() {
 
       <section className="workspace" id="pantry">
         <div className="section-heading">
-          <div><div className="eyebrow">LET'S GET COOKING</div><h2>What’s in your kitchen?</h2><p>Add a few ingredients and let’s find your next favourite.</p></div>
+          <div><div className="eyebrow">LET&apos;S GET COOKING</div><h2>What’s in your kitchen?</h2><p>Add a few ingredients and let’s find your next favourite.</p></div>
           <span className="step-count">01 <i>—</i> 03</span>
         </div>
         <div className="pantry-card">
